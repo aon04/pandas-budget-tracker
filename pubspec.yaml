@@ -1,0 +1,16 @@
+name: panda_budget_tracker
+description: Offline budget tracker with monochrome panda branding.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.3
+
+flutter:
+  uses-material-design: true
